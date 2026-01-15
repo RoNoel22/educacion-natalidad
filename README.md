@@ -38,13 +38,13 @@ Pero las unidades educativas (oferta) no se reducen proporcionalmente
 
 Objetivos Específicos
 
-✅ Analizar la evolución histórica de matrícula y unidades (2011-2023)
-✅ Desarrollar un modelo predictivo de presión de cierre
-✅ Proyectar 3 escenarios futuros (2024-2026) con probabilidades de riesgo
-✅ Calcular la capacidad teórica mínima del sistema
-✅ Visualizar hallazgos en dashboard interactivo
+Analizar la evolución histórica de matrícula y unidades (2011-2023)
+Desarrollar un modelo predictivo de presión de cierre
+Proyectar 3 escenarios futuros (2024-2026) con probabilidades de riesgo
+Calcular la capacidad teórica mínima del sistema
+Visualizar hallazgos en dashboard interactivo
 
-📊 Datos
+Datos
 Dataset Principal (CORE)
 Archivo: evolucion-unidades-de-servicio-y-matricula-2011_2023.csv
 CampoDescripciónTipoanioAño (2011-2023)Integermunicipio_nombreNombre del municipioStringunidades_de_servicio_nivel_inicialN° de establecimientosFloatmatricula_nivel_inicialMatrícula totalFloat
@@ -79,16 +79,16 @@ Vista Principal: Evolución y Proyecciones (2011-2026)
 - Proyección de 3 escenarios 2024-2026
 - Identificación de años con presión de cierre
 
-![Ver Dashboard Interactivo principal](image.png) 
- [Ver Dashboard Interactivo] ttps://public.tableau.com/views/Anlisisdepresindecierreenelnivelinicial/Dashboard1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+![Ver Dashboard Interactivo principal] (imagen/dashboard_principal.png) 
+ [Ver Dashboard Interactivo] https://public.tableau.com/authoring/Evolucindelamatrculaencontextodecadadelanatalidad20112023/Dashboard1#1
 
  Análisis de Riesgo: Probabilidades por Escenario
 - Comparación visual de riesgo (Normal, Malo, Crítico)
 - Probabilidades cuantificadas del modelo ML
 - Niveles de riesgo por color
 
-![Ver Dashboard Interactivo, análisis de Riesgo: Probabilidades por Escenario](image-1.png) 
- [Ver Dashboard Interactivo] https://public.tableau.com/views/Evolucindematrcula20112023/Probabilidaddepresinporescenario?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+![Ver Dashboard Interactivo, análisis de Riesgo: Probabilidades por Escenario] (imagen/probabilidaddepresion.png) 
+ [Ver Dashboard Interactivo] https://public.tableau.com/app/profile/rocio.noelia.herrera/viz/Probabilidaddepresinporescenario/Evolucindelamatrculaencontextodecadadelanatalidad20112026#1
 
 🔬 Metodología
 
@@ -279,18 +279,10 @@ Programadora / Analista de datos
 🔗 LinkedIn: https://www.linkedin.com/in/roc%C3%ADo-noel/  
 🔗 Portfolio: https://portafoliorocionoel.netlify.app/
 
-🙏 Agradecimientos
+Agradecimientos
 
 Ministerio de Educación de la Nación Argentina por la disponibilidad de datos
 públicos que hicieron posible este análisis
-
-
-📚 Referencias y Documentación Adicional
-
-Metodología Detallada
-Diccionario de Datos
-Queries SQL Analíticas
-Insights y Hallazgos
 
 <div align="center">
 Proyecto desarrollado con foco en análisis, criterio metodológico
